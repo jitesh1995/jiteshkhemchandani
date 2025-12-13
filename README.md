@@ -1,3 +1,10 @@
+#C# Current Focus (Dec 2025)
+
+- Building AI + DevOps automation projects
+- Improving CI/CD pipelines and cloud infrastructure
+- Exploring AI-assisted developer tooling
+
+
 # Hi, I’m Jitesh Khemchandani 👋
 
 **DevOps | Data Engineering | Network Ops (NOC) Automation**
