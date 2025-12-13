@@ -31,5 +31,5 @@ I specialize in building **reliable infrastructure, CI/CD pipelines, cloud-nativ
 
 ## 📫 Connect with me
 - LinkedIn: [linkedin.com/in/jiteshkhemchandani](https://www.linkedin.com/in/jiteshkhemchandani)
-- Email: jxk7806@mavs.uta.edu
+-- Email: jxk7806@gmail.com
 - Location: Dallas–Fort Worth, TX
